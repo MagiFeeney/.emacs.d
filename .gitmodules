@@ -4,3 +4,6 @@
 [submodule "emux"]
 	path = emux
 	url = https://github.com/MagiFeeney/emux
+[submodule "slate"]
+	path = slate
+	url = https://github.com/MagiFeeney/slate.git

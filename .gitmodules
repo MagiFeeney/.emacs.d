@@ -1,3 +1,6 @@
 [submodule "termose"]
 	path = termose
 	url = git@github.com:MagiFeeney/termose.git
+[submodule "emux"]
+	path = emux
+	url = https://github.com/MagiFeeney/emux

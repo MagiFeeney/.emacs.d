@@ -244,6 +244,16 @@
 (load-file "~/.emacs.d/function.el")
 (load-file "~/.emacs.d/kmacros.el")
 
+(use-package emux
+  :load-path "~/.emacs.d/emux"
+  :bind-keymap ("C-c e" . emux-command-map)
+  )
+
+(use-package slate
+  :load-path "~/.emacs.d/slate"
+  :bind (("C-c w" . slate))
+  )
+
 (use-package termose
   :load-path "~/.emacs.d/termose"
   :commands (termose termose-menu termose-notebook termose-notebook-add)

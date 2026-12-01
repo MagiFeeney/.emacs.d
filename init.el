@@ -246,6 +246,7 @@
 
 (use-package emux
   :load-path "~/.emacs.d/emux"
+  :commands (emux-restore emux-new emux-run emux-switch emux-list emux-scrollback emux-rename emux-detach emux-kill)
   :bind-keymap ("C-c e" . emux-command-map)
   )
 
